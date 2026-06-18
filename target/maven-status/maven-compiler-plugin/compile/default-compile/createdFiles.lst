@@ -1,0 +1,8 @@
+com/jobseekercopilot/userprofileservice/exception/ResourceNotFoundException.class
+com/jobseekercopilot/userprofileservice/repository/UserProfileRepository.class
+com/jobseekercopilot/userprofileservice/UserProfileServiceApplication.class
+com/jobseekercopilot/userprofileservice/exception/GlobalExceptionHandler.class
+com/jobseekercopilot/userprofileservice/service/UserProfileService.class
+com/jobseekercopilot/userprofileservice/controller/UserProfileController.class
+com/jobseekercopilot/userprofileservice/exception/BadRequestException.class
+com/jobseekercopilot/userprofileservice/model/UserProfile.class
