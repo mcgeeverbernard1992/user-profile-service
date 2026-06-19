@@ -1,0 +1,8 @@
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/exception/BadRequestException.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/controller/UserProfileController.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/UserProfileServiceApplication.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/repository/UserProfileRepository.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/exception/GlobalExceptionHandler.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/service/UserProfileService.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/model/UserProfile.java
+/home/bernard-mcgeever/Workspace/give-it-a-bash/job-seeker-copilot/user-profile-service/src/main/java/com/jobseekercopilot/userprofileservice/exception/ResourceNotFoundException.java
